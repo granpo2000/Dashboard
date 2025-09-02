@@ -1,0 +1,84 @@
+/* ----- Fundo e transições ----- */
+body {
+    min-height: 100vh;
+    background: linear-gradient(to right, #0d1b2a, #1b3b5a); /* Azul escuro para azul claro */
+    color: #ffffff;
+    transition: background 0.5s ease, color 0.5s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    transition: all 0.5s ease;
+}
+
+/* ----- Dashboard ----- */
+.dashboard-title {
+    background-color: #ffffff; /* fundo branco */
+    color: #0d1b2a;           /* texto azul escuro */
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* ----- Tabela ----- */
+table {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.table thead {
+    background-color: rgba(255,255,255,0.1);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(255,255,255,0.05);
+}
+
+/* ----- Badges de status ----- */
+.badge {
+    font-size: 0.9rem;
+    padding: 0.5em 0.8em;
+    border-radius: 12px;
+}
+
+/* ----- Botões ----- */
+.btn-success {
+    background-color: #1b7ed2;
+    border-color: #1b7ed2;
+    transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #3ea0f2;
+    border-color: #3ea0f2;
+}
+
+/* ----- Forms ----- */
+.form-select, .form-control {
+    border-radius: 8px;
+    padding: 0.4rem 0.6rem;
+}
+
+/* ----- Navbar ----- */
+.navbar {
+    background-color: #0d1b2a !important;
+    transition: background-color 0.5s ease;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* ----- Alertas ----- */
+.alert {
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+/* ----- Efeitos gerais ----- */
+a, a:hover {
+    text-decoration: none;
+}
